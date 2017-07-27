@@ -5,14 +5,14 @@ It contains two parts, the pre-processor (CL_preprocess) and the post-processor 
 Part of the pre-processor is an AMF calculator. The code for this calculator - effectively treated as a 'black box' - is not included in this repository, but can instead be found [here](https://github.com/LukeSurl/amf581g).
 
 ## Install:
-*[[Install instructions]]
-*[[List of required modules]]
+* [[Install instructions]]
+* [[List of required modules]]
 
 ## Quick use guides
-*[[Required satellite data]]
-*[[Required GEOS-Chem data]]
-*[[Pre-processing]]
-*[[Simple visualisation 
+* [[Required satellite data]]
+* [[Required GEOS-Chem data]]
+* [[Pre-processing]]
+* [[Simple visualisation 
 
 ## Code specifics
 For users looking to modify the code
