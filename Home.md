@@ -12,7 +12,7 @@ Part of the pre-processor is an AMF calculator. The code for this calculator - e
 * [[Required satellite data]]
 * [[Required GEOS-Chem data]]
 * [[Pre-processing]]
-* [[Simple visualisation 
+* [[Simple visualisation]]
 
 ## Code specifics
 For users looking to modify the code
