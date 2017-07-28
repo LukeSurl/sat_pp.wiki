@@ -6,7 +6,6 @@ Part of the pre-processor is an AMF calculator. The code for this calculator - e
 
 ## Install:
 * [[Install instructions]]
-* [[List of required modules]]
 
 ## Quick use guides
 * [[Required satellite data]]
