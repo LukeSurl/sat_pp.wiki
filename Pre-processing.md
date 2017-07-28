@@ -12,7 +12,7 @@ Before a new run can be processed, some directories and links need to be created
 
 * The `D` option allows the user to select the top-level directory - the pre-processor will read and write data to sub-directories of this folder.
 
-The `N` option prompts the user to create a new (empty) set of directories and new links in preparation for a new run.
+* The `N` option prompts the user to create a new (empty) set of directories and new links in preparation for a new run.
 The user will then be asked to specify the following things:
     1. The name of the run. This will be the name of the subdirectory of the top-level directory within which all the run's files will be saved.
     2. The span of dates the user wishes to process data for.
