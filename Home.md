@@ -8,9 +8,8 @@ Part of the pre-processor is an AMF calculator. The code for this calculator - e
 * [[Install instructions]]
 
 ## Quick use guides
-* [[Required satellite data]]
-* [[Required GEOS-Chem data]]
 * [[Pre-processing]]
+* [[Offline pacific correction]]
 * [[Simple visualisation]]
 
 ## Code specifics
