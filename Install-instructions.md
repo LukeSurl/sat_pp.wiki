@@ -24,5 +24,5 @@
         * This module is deprecated, and replacing it within the code is an open task. On the Edinburgh system, the bpch module code required a small bug fix adjustment, changing line 701 in `````bpch.py````` to be `````datamap = memmap(bpch_path, dtype = time_type, offset = _general_header_type.itemsize, mode = mode, shape = (int(itemcount,)))`````
     * `````dateutil`````
 
-4. Install the [amf581g](https://github.com/LukeSurl/amf581g) utility.
+4. Install the [amf581g](https://github.com/LukeSurl/amf581g) utility in a separate folder.
 
