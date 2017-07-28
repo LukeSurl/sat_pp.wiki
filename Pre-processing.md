@@ -36,3 +36,8 @@ Option `[3b]` does only the shell script creation.
 The AMF calculator takes a significant length of time to process each day's data. Therefore, the pre-processor prepares a script to submit multiple jobs to an LSF queue, allowing the data to be processed in parallel.
 
 Option `[4] Run AMF calculator` executes the shell script created. The AMF calculator is run as an external program, so there is no prompt as to when it completes in the pre-processor.
+
+## Apply pacific correction ##
+_Note: This step can be run while waiting for the AMF calculation to finish._
+
+Option `[5] Apply pacific correction to slant columns` reads the file created by the [[offline pacific correction]]. The user is prompted for the path to this file. 
