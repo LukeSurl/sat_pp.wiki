@@ -1,4 +1,6 @@
-1. Download the repository to the folder of choice. (see [here](https://git-scm.com/docs/git-clone) for documentation on `````git-clone`````)
+1. Download the repository to the folder of choice.
+
+    `````git clone https://github.com/LukeSurl/sat_pp.git`````
 
 2. Using the `chmod` command, make the following files executable:
 
