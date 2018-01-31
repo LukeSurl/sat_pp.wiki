@@ -1,6 +1,5 @@
 1. Download the repository to the folder of choice. (see [here](https://git-scm.com/docs/git-clone) for documentation on `````git-clone`````)
 
-or
 2. Using the `chmod` command, make the following files executable:
 
     `````chmod +x CL.py`````
